@@ -1,0 +1,20 @@
+name: "prettyplease"
+description: "A minimal `syn` syntax tree pretty-printer"
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://crates.io/crates/prettyplease"
+  }
+  url {
+    type: ARCHIVE
+    value: "https://static.crates.io/crates/prettyplease/prettyplease-0.1.25.crate"
+  }
+  version: "0.1.25"
+  # Dual-licensed, using the least restrictive per go/thirdpartylicenses#same.
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2023
+    month: 3
+    day: 22
+  }
+}
